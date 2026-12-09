@@ -10,7 +10,7 @@ void checkValidInput() {
     if (cin.fail()) {
         cin.clear();
         cin.ignore(10000, '\n');
-        throw "Incorrect input";
+        throw "Incorrect input!";
     }
 }
 
